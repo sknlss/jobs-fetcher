@@ -1,0 +1,28 @@
+# Настройки и секреты
+.env
+.env.*
+!.env.example
+compose.override.yml
+compose.override.yaml
+
+# Данные базы (том в compose именованный, но на случай локального каталога)
+pgdata/
+postgres-data/
+*.sql.gz
+*.dump
+
+# Результаты тестов и мусор
+tests/out/
+*.log
+*.tmp
+*.swp
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Личные наборы правил и списки поисков (в репозитории только *.example.*)
+rules.tsv
+rules.local.tsv
+searches.txt
+searches.local.txt

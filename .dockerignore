@@ -1,0 +1,4 @@
+.env
+compose.override.yml
+.git
+tests/out

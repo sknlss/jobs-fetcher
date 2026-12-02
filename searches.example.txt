@@ -1,0 +1,5 @@
+# Пример списка поисков: по одной ссылке на строку. Строки, начинающиеся с #, и пустые строки игнорируются.
+# Ссылки — из адресной строки браузера на странице поиска hh.ru; подставьте свои.
+https://hh.ru/search/vacancy?text=python+разработчик&area=1&work_format=REMOTE&salary=150000&label=with_salary
+https://hh.ru/search/vacancy?text=%D0%B0%D0%BD%D0%B0%D0%BB%D0%B8%D1%82%D0%B8%D0%BA+%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D1%85&area=2&order_by=publication_time
+https://hh.ru/search/vacancy?text=DevOps&area=113&experience=between3And6&search_field=name
